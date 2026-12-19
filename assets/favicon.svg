@@ -1,0 +1,6 @@
+<!-- PLACEHOLDER: Favicon tipográfico temporário. Substituir pela logo oficial quando enviada pelo cliente. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AL Latarias">
+  <rect width="64" height="64" rx="12" fill="#0a0a0c"/>
+  <path d="M10 12h46l-6 40H4z" fill="#e10600"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial Narrow, Impact, sans-serif" font-weight="900" font-style="italic" font-size="30" fill="#ffffff" letter-spacing="-1">AL</text>
+</svg>
