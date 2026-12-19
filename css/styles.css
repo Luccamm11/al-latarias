@@ -1578,21 +1578,12 @@ footer {
     color: #fff;
   }
 
-  .hero-wireframe {
+  .hero-logo {
+    display: block;
     width: 100%;
     height: auto;
-  }
-
-  .hero-placeholder-tag {
-    margin-top: -12px;
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.45);
-    border: 1px dashed rgba(255, 255, 255, 0.22);
-    border-radius: 999px;
-    padding: 5px 12px;
+    border-radius: 18px;
+    filter: drop-shadow(0 22px 40px rgba(225, 6, 0, 0.35)) drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
   }
 
   .cat-grid,
