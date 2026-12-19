@@ -1,0 +1,5 @@
+# Troque SEU-DOMINIO.com.br pelo domínio real ao publicar.
+User-agent: *
+Allow: /
+
+Sitemap: https://SEU-DOMINIO.com.br/sitemap.xml
